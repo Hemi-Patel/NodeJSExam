@@ -1,0 +1,571 @@
+{
+	"info": {
+		"_postman_id": "ad09e995-85f9-4810-a37d-c93d5d0ca7f9",
+		"name": "Recipe",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47032526",
+		"_collection_link": "https://material-administrator-38975980-2111007.postman.co/workspace/hemi-patel's's-Workspace~3631496f-f932-4104-8012-b38995daf2e3/collection/47032526-ad09e995-85f9-4810-a37d-c93d5d0ca7f9?action=share&source=collection_link&creator=47032526"
+	},
+	"item": [
+		{
+			"name": "http://localhost:8000/api/register",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "userName",
+							"value": "Priya",
+							"type": "text"
+						},
+						{
+							"key": "email",
+							"value": "priya@test.in",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "12345",
+							"type": "text"
+						},
+						{
+							"key": "role",
+							"value": "User",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/register",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/login",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJVc2VySUQiOiI2OTBmMDAwYmIwOWJiMzYzMzFjNGUyMWMiLCJpYXQiOjE3NjI1OTE3Mzl9.jmrCy7CWLhobVT1cvM8Pl6WIIOfkpHuIABozrYfM8vM",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "email",
+							"value": "john@test.in",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "12345",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/admin/viewUser",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJVc2VySUQiOiI2OTBmMDRhYzMzNDEyNzhlOTRjNTdmNjAiLCJpYXQiOjE3NjI1OTg5ODR9.MkqpLnDZ-rqvrn_iDuzapt10hDPgWPoUqhz8Xemn4BA",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8000/api/admin/viewUser",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"admin",
+						"viewUser"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/admin/deleteUser/690f111aeddf35a5c966c05a",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJVc2VySUQiOiI2OTBmMTExYWVkZGYzNWE1Yzk2NmMwNWEiLCJpYXQiOjE3NjI1OTUxNTh9.ZvwWT8hGwHmGWda4RxP9c9rAGDhsXQsuaKgScafcv8E",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "name",
+							"value": "abcd",
+							"type": "text"
+						},
+						{
+							"key": "ingredients",
+							"value": "abcd",
+							"type": "text"
+						},
+						{
+							"key": "recipe",
+							"value": "iewuiqyiuyqwd",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/admin/deleteUser/690f111aeddf35a5c966c05a",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"admin",
+						"deleteUser",
+						"690f111aeddf35a5c966c05a"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/Recipes/addRecipes",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJVc2VySUQiOiI2OTBmMjFhY2NjNzczMzZlZTUxNmQxNTciLCJpYXQiOjE3NjI2MDMzNDN9.yBcqvbZnX-dm2h8ytfmy_n027KJYQ3SDh2u8_aRnCN4",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "name",
+							"value": "Pizza",
+							"type": "text"
+						},
+						{
+							"key": "ingredients",
+							"value": "Panneer,cheese",
+							"type": "text"
+						},
+						{
+							"key": "recipe",
+							"value": "abcd",
+							"type": "text"
+						},
+						{
+							"key": "user",
+							"value": "690f2ee8874c45749f6f7ad8",
+							"type": "text"
+						},
+						{
+							"key": "comment",
+							"value": "690f33ed7d0f36513e04c160",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/Recipes/addRecipes",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"Recipes",
+						"addRecipes"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/Recipes/editRecipes/690f19ed0c7f645f25dd3202",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJVc2VySUQiOiI2OTBmMjFhY2NjNzczMzZlZTUxNmQxNTciLCJpYXQiOjE3NjI2MDMzNDN9.yBcqvbZnX-dm2h8ytfmy_n027KJYQ3SDh2u8_aRnCN4",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "name",
+							"value": "Momos",
+							"type": "text"
+						},
+						{
+							"key": "ingredients",
+							"value": "cabbage",
+							"type": "text"
+						},
+						{
+							"key": "recipe",
+							"value": "iewuiqyiuyqwd",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/Recipes/editRecipes/690f19ed0c7f645f25dd3202",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"Recipes",
+						"editRecipes",
+						"690f19ed0c7f645f25dd3202"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/Recipes/deleteRecipes/690f1a030c7f645f25dd3205",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJVc2VySUQiOiI2OTBmMjFhY2NjNzczMzZlZTUxNmQxNTciLCJpYXQiOjE3NjI2MDQ0MDF9.ma_eDdI5C7M485-ttBxWn7-DMq0uUg-hwVwyCSo9vwI",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": []
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/Recipes/deleteRecipes/690f34177d0f36513e04c163",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"Recipes",
+						"deleteRecipes",
+						"690f34177d0f36513e04c163"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/Recipes/viewRecipes",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJVc2VySUQiOiI2OTBmMjFhY2NjNzczMzZlZTUxNmQxNTciLCJpYXQiOjE3NjI2MDMzNDN9.yBcqvbZnX-dm2h8ytfmy_n027KJYQ3SDh2u8_aRnCN4",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "name",
+							"value": "abcd",
+							"type": "text"
+						},
+						{
+							"key": "ingredients",
+							"value": "abcd",
+							"type": "text"
+						},
+						{
+							"key": "recipe",
+							"value": "iewuiqyiuyqwd",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/Recipes/viewRecipes",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"Recipes",
+						"viewRecipes"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/admin/editUser/690f2091cc77336ee516d148",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJVc2VySUQiOiI2OTBmMDRhYzMzNDEyNzhlOTRjNTdmNjAiLCJpYXQiOjE3NjI1OTg5ODR9.MkqpLnDZ-rqvrn_iDuzapt10hDPgWPoUqhz8Xemn4BA",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "userName",
+							"value": "Hemangi",
+							"type": "text"
+						},
+						{
+							"key": "email",
+							"value": "hemangi@gmail.com",
+							"type": "text"
+						},
+						{
+							"key": "role",
+							"value": "Admin",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/admin/editUser/690f2091cc77336ee516d148",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"admin",
+						"editUser",
+						"690f2091cc77336ee516d148"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/user/viewRecipes",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJVc2VySUQiOiI2OTBmMjFjZGNjNzczMzZlZTUxNmQxNWQiLCJpYXQiOjE3NjI1OTk5NDZ9.gZoAZYjJQapm7Wu_XwnHXIKHy8xOpbBkelZS5fMd7GA",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8000/api/user/viewRecipes",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"user",
+						"viewRecipes"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/user/addComments",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJVc2VySUQiOiI2OTBmMjFjZGNjNzczMzZlZTUxNmQxNWQiLCJpYXQiOjE3NjI1OTk5NDZ9.gZoAZYjJQapm7Wu_XwnHXIKHy8xOpbBkelZS5fMd7GA",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "comment",
+							"value": "Yummy Recipe.........",
+							"type": "text"
+						},
+						{
+							"key": "recipe",
+							"value": "690f352c7d0f36513e04c171",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/user/addComments",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"user",
+						"addComments"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/user/editComments/690f2dbe0620b9cf9b4ad03d",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJVc2VySUQiOiI2OTBmMjFjZGNjNzczMzZlZTUxNmQxNWQiLCJpYXQiOjE3NjI2MDI5OTB9.mzIG7Z3-jLq_HrYMvyi8QkwmEkRSHoCg04lvwFNAjZM",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "comment",
+							"value": "It's Good recipe",
+							"type": "text"
+						},
+						{
+							"key": "recipe",
+							"value": "690f1d837dd35aae1fe2c2d4",
+							"type": "text"
+						},
+						{
+							"key": "user",
+							"value": "690f21cdcc77336ee516d15d",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/user/editComments/690f2dbe0620b9cf9b4ad03d",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"user",
+						"editComments",
+						"690f2dbe0620b9cf9b4ad03d"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
